@@ -26,12 +26,6 @@ Demo story:
 5. Anna receives a WhatsApp-like mock notification: "Heute 14:00 statt 17:00."
 6. When Anna accepts, the empty slot is refilled and the admin dashboard shows the saved appointment.
 
-No external notification provider is required:
-
-- no SMS API
-- no WhatsApp API
-- no database
-- JSON/mock data only
 
 Configuration:
 
